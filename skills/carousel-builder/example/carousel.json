@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "name": "Your Coaching Brand",
+    "handle": "@yourhandle",
+    "bg": "#0E0E10",
+    "fg": "#F5F5F2",
+    "accent": "#FF5A47",
+    "font": "Inter"
+  },
+  "slides": [
+    { "kicker": "Training", "title": "3 mistakes that **stall** your progress" },
+    { "kicker": "Mistake 1", "title": "Changing your plan every week", "body": "Your body adapts to **consistency**. Run a program for at least 6-8 weeks before judging it." },
+    { "kicker": "Mistake 2", "title": "Never tracking your lifts", "body": "If you don't write it down, you can't apply **progressive overload**." },
+    { "kicker": "Mistake 3", "title": "Ignoring sleep", "body": "Less than 7 hours a night hurts recovery, appetite and performance." },
+    { "kicker": "Your turn", "title": "Which one are you fixing **this week**?", "cta": "Save this post" }
+  ]
+}

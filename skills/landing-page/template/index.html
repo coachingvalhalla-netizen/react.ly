@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coaching Program</title>
+<meta name="description" content="One-to-one online coaching: training, nutrition and habits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0E10;--surface:#18181B;--fg:#F5F5F2;--muted:#A1A1AA;--accent:#FF5A47;--radius:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header{padding:20px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;letter-spacing:-.02em}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);font-weight:800;text-decoration:none;padding:16px 28px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.small{padding:10px 18px;font-size:14px}
+.hero{padding:80px 0 64px}
+.kicker{color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.05;letter-spacing:-.03em;margin:16px 0 20px;max-width:16ch}
+.lead{color:var(--muted);font-size:20px;max-width:56ch;margin-bottom:32px}
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;margin-bottom:28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border-radius:var(--radius);padding:28px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted)}
+.steps{counter-reset:s}
+.steps .card::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:800;margin-bottom:14px}
+details{background:var(--surface);border-radius:var(--radius);padding:20px 24px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin-top:10px}
+.final{text-align:center;background:var(--surface);border-radius:var(--radius);padding:56px 24px;margin:32px 0 64px}
+.final p{color:var(--muted);margin:0 auto 28px;max-width:48ch}
+footer{color:var(--muted);font-size:14px;padding:32px 0;border-top:1px solid #27272A}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="logo">Brand</span><a class="btn small" href="#apply">Apply</a></div></header>
+
+<main>
+  <div class="wrap hero">
+    <span class="kicker">Online coaching</span>
+    <h1>Headline that names the result your client wants</h1>
+    <p class="lead">One or two sentences: who this is for, what changes for them, and why your method is different.</p>
+    <a class="btn" href="#apply">Primary call to action</a>
+  </div>
+
+  <section><div class="wrap">
+    <h2>Is this for you?</h2>
+    <div class="grid">
+      <div class="card"><h3>Pain point 1</h3><p>Describe it in the client's own words.</p></div>
+      <div class="card"><h3>Pain point 2</h3><p>Describe it in the client's own words.</p></div>
+      <div class="card"><h3>Pain point 3</h3><p>Describe it in the client's own words.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>How it works</h2>
+    <div class="grid steps">
+      <div class="card"><h3>Step one</h3><p>What happens first.</p></div>
+      <div class="card"><h3>Step two</h3><p>What happens next.</p></div>
+      <div class="card"><h3>Step three</h3><p>What the client gets ongoing.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Question one?</summary><p>Answer.</p></details>
+    <details><summary>Question two?</summary><p>Answer.</p></details>
+    <details><summary>Question three?</summary><p>Answer.</p></details>
+  </div></section>
+
+  <div class="wrap" id="apply">
+    <div class="final">
+      <h2>Closing headline</h2>
+      <p>Restate the promise and remove the last doubt.</p>
+      <a class="btn" href="#">Primary call to action</a>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">© Brand</div></footer>
+</body>
+</html>

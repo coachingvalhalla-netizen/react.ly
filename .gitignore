@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.mp4
+*.mov
+*.srt
+slides/
+test-output/
